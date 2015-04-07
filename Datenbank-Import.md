@@ -23,3 +23,17 @@ Statt die Parameter für den Datenbankzugriff auf der Kommandozeile angeben zu m
 Anschliessend kann der Import ohne weitere Optionen, einfach nur mit '-i' aktiviert werden.
 
     marcel -i b3kat
+
+## Datenbank vorbereiten
+
+Um MARCel mit eingeschränktem Zugriff auf MySQL nutzen zu können, muss man eine Datenbank anlegen. Der Standardname ist **marcel**, aber jeder andere Name ist auch möglich und muss dann als Parameter an MARCel übergeben werden.
+
+    CREATE DATABASE IF NOT EXITS marcel CHARACTER SET utf8
+
+Für den Zugriff wird dann noch ein Nutzer benötigt.
+
+    CREATE USER 'marceluser'@'localhost' identified by '<passwd>'
+
+Der Nutzer sollte vollen Zugriff auf die Datenbank **marcel** bekommen, um Tabellen auch löschen und wieder anlegen zu können.
+
+    grant all privileges on marcel.* to 'marceluser'@'localhost'
