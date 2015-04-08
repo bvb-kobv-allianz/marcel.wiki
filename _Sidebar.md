@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Voraussetzungen]]
 - [[Installieren]]
-- [MARCXML Analysieren](MARCXML-Analysieren)
+- [Dateien Analysieren](Dateien-Analysieren)
 - [[Ergebnisdateien]]
 - [Datenbank Import](Datenbank-Import)
 - [[Datenbankschema]]
