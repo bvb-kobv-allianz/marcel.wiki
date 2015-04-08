@@ -6,6 +6,6 @@
 
 [[Ergebnisdateien]]
 
-[Datebank-Import][Datenbank Import]
+[[Datebank-Import]]
 
 [[Datenbankschema]]
