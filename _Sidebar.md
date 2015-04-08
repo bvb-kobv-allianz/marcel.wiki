@@ -1,5 +1,11 @@
 [[Home]]
+
 [[Voraussetzungen]]
+
 [[Installieren]]
-[[Datebank Import]]
+
+[[Ergebnisdateien]]
+
+[[DatebankImport]]
+
 [[Datenbankschema]]
