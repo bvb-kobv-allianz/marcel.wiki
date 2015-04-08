@@ -25,8 +25,8 @@ Hier ein Beispielausschnitt:
 
 ## Fehlerstatistik
 
-TODO
+Enthält eine Statistik über die Anzahl der unterschiedlichen, gefundenen Fehler.
 
 ## Fehlersätze
 
-Diese Datei enthält ein Mapping zwischen Satzkennungen und Fehlerbezeichnungen. Mit dieser Datei kann herausgefunden werden, welche Sätze einen bestimmten Fehler aufweisen oder welche Fehler ein Satz hat.
+Diese Datei enthält ein Mapping zwischen Satzkennungen und Fehlerbezeichnungen. Damit kann herausgefunden werden, welche Sätze einen bestimmten Fehler aufweisen oder welche Fehler ein Satz hat.
