@@ -1,1 +1,1 @@
-[BVB](www.bib-bvb.de) / [KOBV](www.kobv.de)  
+[BVB](http://www.bib-bvb.de) / [KOBV](http://www.kobv.de)  
