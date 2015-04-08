@@ -1,4 +1,6 @@
-# Windows (ab XP)
+# Installation
+
+## Windows (ab XP)
 
 Für die Installation ist die MARCel ZIP-Datei in einen beliebigen Ordner auszupacken, z.B. `C:\Java`. Dabei wird dort ein Ordner angelegt, der die zu MARCel gehörenden Resourcen und Skripte enthält.
 Anschließend muß die Umgebungsvariable `MARCEL_HOME` auf den Pfad zum MARCel Ordner gesetzt werden.
@@ -14,7 +16,7 @@ Umgebungsvariable | Beispielwert | Kommentar
 `MARCEL_HOME`       | `C:\Java\marcel-0.1`            | Pfad zur MARCel Installation
 `PATH`              | `%PATH%,%MARCEL_HOME%\bin`      | Standard Umgebungsvariable
 
-# Unix-basierte Systeme (Linux, Solaris, Mac OS-X)
+## Unix-basierte Systeme (Linux, Solaris, Mac OS-X)
 
 Für die Installation das Distributions Archive (`.tar.gz`) in einen beliebigen Ordner auspacken, z.B. `/usr/local/marcel` oder auch `%HOME/.marcel` für nur einen Nutzer in dessen Home Verzeichnis.
 Anschließend muß die Umgebungsvariable `MARCEL_HOME` auf den Pfad zur `MARCel` Installation gesetzt werden, z.B. `export MARCEL_HOME=/usr/local/marcel`.
