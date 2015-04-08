@@ -16,7 +16,7 @@ Umgebungsvariable | Beispielwert | Kommentar
 `MARCEL_HOME`       | `C:\Java\marcel-0.1`            | Pfad zur MARCel Installation
 `PATH`              | `%PATH%,%MARCEL_HOME%\bin`      | Standard Umgebungsvariable
 
-## Unix-basierte Systeme (Linux, Solaris, Mac OS-X)
+## Unix-basierte Systeme (Linux, Solaris, OS-X)
 
 Für die Installation das Distributions Archive (`.tar.gz`) in einen beliebigen Ordner auspacken, z.B. `/usr/local/marcel` oder auch `%HOME/.marcel` für nur einen Nutzer in dessen Home Verzeichnis.
 Anschließend muß die Umgebungsvariable `MARCEL_HOME` auf den Pfad zur `MARCel` Installation gesetzt werden, z.B. `export MARCEL_HOME=/usr/local/marcel`.
