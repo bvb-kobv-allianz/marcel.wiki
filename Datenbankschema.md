@@ -1,5 +1,7 @@
 # Datenbankschema
 
+[[images/marcel_schema_0.1.png]]
+
 ## Tabellen
 
 | Tabelle | Beschreibung |
